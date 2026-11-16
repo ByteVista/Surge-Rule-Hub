@@ -21,7 +21,7 @@
 
 > 本区域由 GitHub Actions 自动刷新，唯一内容来源是 `dist/Final-Recommended.conf`，包含 `[General]` 和 `[Rule]`。请不要手动编辑本区域。
 
-> 最后构建：`2026-11-10T06:05:13Z` · 来源 Commit：[`d5d4300`](https://github.com/ByteVista/Surge-Rule-Hub/commit/d5d4300c6316bac6106c14fb75e0a590d383425e) · [Actions Run #42766107763](https://github.com/ByteVista/Surge-Rule-Hub/actions/runs/42766107763)
+> 最后构建：`2026-11-16T07:10:49Z` · 来源 Commit：[`5ee4b3e`](https://github.com/ByteVista/Surge-Rule-Hub/commit/5ee4b3ecfa494f625d8d9632f4776dd533b77f90) · [Actions Run #43821936870](https://github.com/ByteVista/Surge-Rule-Hub/actions/runs/43821936870)
 
 GitHub 代码块右上角可直接复制；也可打开 [`dist/Final-Recommended.conf`](dist/Final-Recommended.conf) 查看文件。
 
@@ -165,6 +165,8 @@ IP-ASN,56040,DIRECT,no-resolve
 IP-ASN,45090,DIRECT,no-resolve
 
 # ===== Remote IP / ASN rules =====
+# > Advertising [awa]
+RULE-SET,https://raw.githubusercontent.com/ByteVista/Surge-Rule-Hub/main/rules/ads.ip.list,REJECT,no-resolve
 # > Apple API [elysian]
 RULE-SET,https://raw.githubusercontent.com/ByteVista/Surge-Rule-Hub/main/rules/apple-api.ip.list,Apple,no-resolve
 # > Wi-Fi Calling US [henry]

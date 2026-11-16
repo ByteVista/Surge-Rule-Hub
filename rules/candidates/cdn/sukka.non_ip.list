@@ -2652,6 +2652,7 @@ DOMAIN,maps.wikimedia.org
 DOMAIN,maptile.osmand.net
 DOMAIN,media-cms.ayoba.me
 DOMAIN,media.cgtrader.com
+DOMAIN,media.datacamp.com
 DOMAIN,media.flaticon.com
 DOMAIN,media.formula1.com
 DOMAIN,media.gamestop.com
@@ -2689,6 +2690,7 @@ DOMAIN,preview.anysex.com
 DOMAIN,previews.123rf.com
 DOMAIN,proxy.spigotmc.org
 DOMAIN,public.hare200.com
+DOMAIN,public.popclip.app
 DOMAIN-SUFFIX,quip-marketing.com
 DOMAIN,r2cdn.corespeed.io
 DOMAIN,reader.readmoo.com
@@ -3259,6 +3261,7 @@ DOMAIN,imgproxy.flathub.org
 DOMAIN,instafeed.nfcube.com
 DOMAIN-SUFFIX,ipfs.genenetwork.org
 DOMAIN-SUFFIX,ipfs.scalaproject.io
+DOMAIN,iprsoftwaremedia.com
 DOMAIN,jac.yahoosandbox.com
 DOMAIN,js.verygoodvault.com
 DOMAIN,jsmodule.svc.litv.tv
@@ -3344,6 +3347,7 @@ DOMAIN,static.grammarly.com
 DOMAIN,static.helpjuice.com
 DOMAIN,static.incapsula.com
 DOMAIN,static.infomaniak.ch
+DOMAIN,static.karousell.com
 DOMAIN,static.macupdate.com
 DOMAIN,static.mediafire.com
 DOMAIN,static.meteoblue.com
