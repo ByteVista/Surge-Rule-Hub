@@ -292,6 +292,7 @@ DOMAIN,ch1.chtm.hinet.net
 DOMAIN,ds19.vipconnect.mx
 DOMAIN,eregli.flix.net.tr
 DOMAIN,fetkt1.seed.net.tw
+DOMAIN,fetml1.seed.net.tw
 DOMAIN,fetnt1.seed.net.tw
 DOMAIN,fetsz1.seed.net.tw
 DOMAIN,fetyl1.seed.net.tw
@@ -736,6 +737,7 @@ DOMAIN,speedtest.nethiz.net
 DOMAIN,speedtest.netpool.in
 DOMAIN,speedtest.netrack.ru
 DOMAIN,speedtest.oopaya.com
+DOMAIN,speedtest.opiquad.it
 DOMAIN,speedtest.quadro.net
 DOMAIN,speedtest.quickqc.nl
 DOMAIN-SUFFIX,speedtest.railtel.in
@@ -939,6 +941,7 @@ DOMAIN,speedtest.cvalley.net
 DOMAIN,speedtest.dcsi.net.au
 DOMAIN,speedtest.dimdams.com
 DOMAIN,speedtest.duocast.net
+DOMAIN,speedtest.edgefox.net
 DOMAIN,speedtest.ediscom.net
 DOMAIN,speedtest.elsynet.net
 DOMAIN,speedtest.elxireit.in
@@ -1399,8 +1402,10 @@ DOMAIN,ookla.soc.atharva.co.id
 DOMAIN,ookla.speedtest.cnix.cn
 DOMAIN,perf-01.ixn.as42689.net
 DOMAIN,prescott1.cabospeed.com
+DOMAIN,seednet-hc1.seed.net.tw
 DOMAIN,seednet-tc1.seed.net.tw
 DOMAIN,seednet-tn1.seed.net.tw
+DOMAIN,seednet-tp1.seed.net.tw
 DOMAIN,seednet-ty1.seed.net.tw
 DOMAIN,sp-chi-01.ezeefiber.net
 DOMAIN,sp-sea-01.ezeefiber.net
@@ -1627,6 +1632,7 @@ DOMAIN,bytp-speedtest-1.123.net
 DOMAIN,cbpuspeed.aspensmart.net
 DOMAIN,cesu-hz.zjtelecom.com.cn
 DOMAIN,cesu-nb.zjtelecom.com.cn
+DOMAIN,dallas.outboundrix.cloud
 DOMAIN,dc1-speed1.alpha-tech.us
 DOMAIN,fla-st01.provenet.com.br
 DOMAIN,fra-eq5-tptest1.31173.se
@@ -1654,6 +1660,7 @@ DOMAIN,ooklaspdtstsvr.zitel.com
 DOMAIN,reflector.aberythmic.com
 DOMAIN,riorancho1.cabospeed.com
 DOMAIN,seacaftest.aptalaska.net
+DOMAIN,seednet-ntp2.seed.net.tw
 DOMAIN,sg-speedtest.fast.net.id
 DOMAIN,siouxcity1.cabospeed.com
 DOMAIN,sirsa.softechinfosol.com
@@ -2315,6 +2322,7 @@ DOMAIN,madvpdspeedtesta.voiped.com
 DOMAIN,mars-speedtest.guzel.net.tr
 DOMAIN,mia-eqx1-ookla-1.99.network
 DOMAIN,mib-rst-sp1.mibroadband.com
+DOMAIN,msk.speedtest.reynard.cloud
 DOMAIN,mspeedtest.linkceara.com.br
 DOMAIN,nets-mad01.servihosting.net
 DOMAIN,ny00svp-speed11.svc.tds.net
@@ -2330,6 +2338,7 @@ DOMAIN,spdtest.omegatelecom.net.br
 DOMAIN,speed.kansas.smishcraft.com
 DOMAIN,speed.lax-1.serverforge.org
 DOMAIN,speedtest-asiago.wifiweb.it
+DOMAIN,speedtest-bne0.encoo.com.au
 DOMAIN,speedtest-ist1.netlojik.com
 DOMAIN,speedtest-lax.perfectip.net
 DOMAIN,speedtest-lhr-01.pdx.net.uk
@@ -2690,6 +2699,7 @@ DOMAIN,edgemark-lax.cust.edgemark.io
 DOMAIN,exc-speedtest.unitedfiber.com
 DOMAIN,ga-speedtest.liveoakfiber.com
 DOMAIN,ksc11-speedtest01.as15108.com
+DOMAIN,librespeed-dtw.rackgenius.com
 DOMAIN,librespeed.lukas-heinrich.com
 DOMAIN,lnk11-speedtest01.as15108.com
 DOMAIN,lsv11-speedtest01.as15108.com

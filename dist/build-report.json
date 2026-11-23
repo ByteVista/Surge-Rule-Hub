@@ -4,8 +4,8 @@
     "awa_ads": {
       "status": "ok",
       "format": "surge",
-      "parsed_rules": 984,
-      "bytes": 27773
+      "parsed_rules": 998,
+      "bytes": 28307
     },
     "sukka_reject_no_drop": {
       "status": "ok",
@@ -22,8 +22,8 @@
     "sukka_speedtest_domainset": {
       "status": "ok",
       "format": "domainset",
-      "parsed_rules": 3496,
-      "bytes": 89951
+      "parsed_rules": 3506,
+      "bytes": 90197
     },
     "v2_discord": {
       "status": "ok",
@@ -34,8 +34,8 @@
     "sukka_cdn_domainset": {
       "status": "ok",
       "format": "domainset",
-      "parsed_rules": 4703,
-      "bytes": 90204
+      "parsed_rules": 4708,
+      "bytes": 90349
     },
     "sukka_cdn_non_ip": {
       "status": "ok",
@@ -70,8 +70,8 @@
     "sukka_ai": {
       "status": "ok",
       "format": "surge",
-      "parsed_rules": 59,
-      "bytes": 2224
+      "parsed_rules": 61,
+      "bytes": 2279
     },
     "sukka_telegram_non_ip": {
       "status": "ok",
@@ -142,14 +142,14 @@
     "sukka_china_ip": {
       "status": "ok",
       "format": "surge",
-      "parsed_rules": 3891,
-      "bytes": 92107
+      "parsed_rules": 3909,
+      "bytes": 92538
     },
     "sukka_china_ip6": {
       "status": "ok",
       "format": "surge",
-      "parsed_rules": 3440,
-      "bytes": 88810
+      "parsed_rules": 3448,
+      "bytes": 89025
     },
     "elysian_apple_update": {
       "status": "ok",
@@ -190,8 +190,8 @@
     "rulego_ai": {
       "status": "ok",
       "format": "surge",
-      "parsed_rules": 74,
-      "bytes": 2560
+      "parsed_rules": 77,
+      "bytes": 2648
     },
     "rulego_wechat": {
       "status": "ok",
@@ -588,9 +588,9 @@
   "services": {
     "ads": {
       "active": "awa",
-      "non_ip": 971,
+      "non_ip": 985,
       "ip": 13,
-      "total": 984
+      "total": 998
     },
     "reject-no-drop": {
       "active": "sukka",
@@ -606,9 +606,9 @@
     },
     "speedtest": {
       "active": "sukka",
-      "non_ip": 3495,
+      "non_ip": 3505,
       "ip": 0,
-      "total": 3495
+      "total": 3505
     },
     "discord": {
       "active": "v2fly",
@@ -618,9 +618,9 @@
     },
     "cdn": {
       "active": "sukka",
-      "non_ip": 4788,
+      "non_ip": 4793,
       "ip": 0,
-      "total": 4788
+      "total": 4793
     },
     "apple-private-relay": {
       "active": "sukka",
@@ -678,9 +678,9 @@
     },
     "ai": {
       "active": "sukka",
-      "non_ip": 59,
+      "non_ip": 61,
       "ip": 0,
-      "total": 59
+      "total": 61
     },
     "us-banks": {
       "active": "fusion",
@@ -871,8 +871,8 @@
     "china-ip": {
       "active": "sukka",
       "non_ip": 1,
-      "ip": 7329,
-      "total": 7330
+      "ip": 7355,
+      "total": 7356
     },
     "wechat": {
       "active": "rulego",
