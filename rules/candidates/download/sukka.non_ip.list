@@ -118,7 +118,6 @@ DOMAIN,ftp.daum.net
 DOMAIN,ftp.eq.uc.pt
 DOMAIN,ftp.funet.fi
 DOMAIN,ftp.is.co.za
-DOMAIN,ftp.ktug.org
 DOMAIN,ftp.lanet.kr
 DOMAIN,ftp.linux.cz
 DOMAIN,ftp.linux.it
@@ -221,6 +220,7 @@ DOMAIN-SUFFIX,packagist.org
 DOMAIN,repo.xtom.com
 DOMAIN,repository.su
 DOMAIN-SUFFIX,s3.yandex.net
+DOMAIN-SUFFIX,sbcmirror.org
 DOMAIN,sft.if.usp.br
 DOMAIN,ubuntu.dts.mg
 DOMAIN,ubuntu.nic.cz
@@ -344,6 +344,7 @@ DOMAIN,apache.hippo.nl
 DOMAIN,apache.is.co.za
 DOMAIN,apache.saix.net
 DOMAIN,apache.uvigo.es
+DOMAIN,apt.armbian.com
 DOMAIN,apt.izzysoft.de
 DOMAIN,c.1password.com
 DOMAIN,cdn.altstore.io
@@ -466,6 +467,7 @@ DOMAIN,archlinux.nic.cz
 DOMAIN-SUFFIX,artifacts.ui.com
 DOMAIN,aus5.mozilla.org
 DOMAIN,b2.mcarchive.net
+DOMAIN,beta.armbian.com
 DOMAIN,boot.netboot.xyz
 DOMAIN,cdimage.kali.org
 DOMAIN-SUFFIX,cdn.blizzard.com
@@ -764,7 +766,6 @@ DOMAIN,cdimage.ubuntu.com
 DOMAIN,cisco.yuntu.com.tw
 DOMAIN,cpan-mirror.rbc.ru
 DOMAIN,cpan.dcc.uchile.cl
-DOMAIN,cpan.mines-albi.fr
 DOMAIN,ctan.dcc.uchile.cl
 DOMAIN,ctan.math.utah.edu
 DOMAIN,ctan.mines-albi.fr
@@ -799,6 +800,7 @@ DOMAIN,ftp.tu-chemnitz.de
 DOMAIN-SUFFIX,ftp2.de.debian.org
 DOMAIN,ftpmirror.your.org
 DOMAIN,ftpserv.tudelft.nl
+DOMAIN,github.armbian.com
 DOMAIN,index.rubygems.org
 DOMAIN,maven.fabricmc.net
 DOMAIN,maven.is-quite.gay
@@ -1453,10 +1455,8 @@ DOMAIN,mirror.debian.ikoula.com
 DOMAIN,mirror.digitaloceans.dev
 DOMAIN,mirror.dimensiondata.com
 DOMAIN,mirror.grid.uchicago.edu
-DOMAIN,mirror.library.ucy.ac.cy
 DOMAIN-SUFFIX,mirror.liquidtelecom.com
 DOMAIN,mirror.mythic-beasts.com
-DOMAIN,mirror.netcologne.de.org
 DOMAIN,mirror.ubuntu.ikoula.com
 DOMAIN,mirror.unix-solutions.be
 DOMAIN,mirror.us.mirhosting.net
@@ -1595,7 +1595,6 @@ DOMAIN,mirror.bharatdatacenter.com
 DOMAIN,mirror.domainhizmetleri.com
 DOMAIN,mirror.improve.nordlo.cloud
 DOMAIN,mirror.retentionrange.co.bw
-DOMAIN,mirror.thunderhosting.cloud
 DOMAIN,mirror.united-gameserver.de
 DOMAIN,mirrors.advancedhosters.com
 DOMAIN-SUFFIX,oss-ap-south-1.aliyuncs.com

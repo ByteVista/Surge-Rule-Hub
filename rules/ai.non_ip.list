@@ -20,6 +20,7 @@ DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN,claude.site
 DOMAIN-SUFFIX,clipdrop.co
+DOMAIN-SUFFIX,opencode.ai
 DOMAIN-SUFFIX,chatgpt.site
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN,ai.google.dev
@@ -42,7 +43,6 @@ DOMAIN,aida.googleapis.com
 DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN,aicode.googleapis.com
-DOMAIN,inference.codeium.com
 DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN,antigravity-unleash.goog

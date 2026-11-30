@@ -291,6 +291,7 @@ DOMAIN,www.librespeed.fi
 DOMAIN,ch1.chtm.hinet.net
 DOMAIN,ds19.vipconnect.mx
 DOMAIN,eregli.flix.net.tr
+DOMAIN,fetdl2.seed.net.tw
 DOMAIN,fetkt1.seed.net.tw
 DOMAIN,fetml1.seed.net.tw
 DOMAIN,fetnt1.seed.net.tw
@@ -651,6 +652,7 @@ DOMAIN,sp1.jdmbroadband.com
 DOMAIN,sp1.vilanetce.com.br
 DOMAIN,spd-ookla.stelogy.io
 DOMAIN,spdt.voenetworks.com
+DOMAIN,speed-fra.laudat.org
 DOMAIN,speed.alsalamnet.net
 DOMAIN-SUFFIX,speed.cloudflare.com
 DOMAIN,speed.coralis.net.au
@@ -709,6 +711,7 @@ DOMAIN,speedtest.grootop.in
 DOMAIN,speedtest.honest.net
 DOMAIN,speedtest.ibertic.es
 DOMAIN,speedtest.idsi.co.uk
+DOMAIN,speedtest.ilitha.com
 DOMAIN,speedtest.imcloud.tw
 DOMAIN,speedtest.infraly.co
 DOMAIN,speedtest.ipcore.com
@@ -2316,6 +2319,7 @@ DOMAIN,hizgaziantep.durunet.com.tr
 DOMAIN,ihgtelecom.brsserver.com.br
 DOMAIN,ipl3pt.syd.ops.aspac.uu.net
 DOMAIN,itanetwork.brsserver.com.br
+DOMAIN,kc.speedtest.rustbanned.net
 DOMAIN,lax-cos2-ookla-1.99.network
 DOMAIN,lmb1-ookla.perf.fastedge.it
 DOMAIN,madvpdspeedtesta.voiped.com
@@ -2484,6 +2488,7 @@ DOMAIN,vitesse3.alliancetelecom.ca
 DOMAIN,wa01svp-speed11.svc.tds.net
 DOMAIN,whvl-ga-st.highlinefast.com
 DOMAIN,afyonspeedtest.fixnet.com.tr
+DOMAIN,ams.speedtest.rustbanned.net
 DOMAIN,atl-speedtest.northstate.net
 DOMAIN,chi-speedtest.northstate.net
 DOMAIN,dal-speedtest.transtelco.net
@@ -2503,6 +2508,7 @@ DOMAIN,ks-speedtest.homeplus.net.tw
 DOMAIN,kzspeedtest01.aunalytics.com
 DOMAIN,ldc01-speedtest.whipcord.com
 DOMAIN,lg-speedtest.homeplus.net.tw
+DOMAIN,lhr.speedtest.rustbanned.net
 DOMAIN,lifitelecom.brsserver.com.br
 DOMAIN,mia-speedtest.northstate.net
 DOMAIN,myspeedtest.atcbroadband.com
@@ -2750,6 +2756,7 @@ DOMAIN,speedtest-stm.redeconecta.com
 DOMAIN,speedtest-syd.optusnet.com.au
 DOMAIN,speedtest-tac1.gigabitnow.com
 DOMAIN,speedtest-valdagno.wifiweb.it
+DOMAIN,speedtest.10gtelecomindia.com
 DOMAIN,speedtest.ams0.nl.as61049.net
 DOMAIN,speedtest.ams1.hivelocity.net
 DOMAIN,speedtest.artofautomation.net
@@ -2906,6 +2913,7 @@ DOMAIN,speedtest-ldn.voxtelecom.co.za
 DOMAIN,speedtest-lil.one-elephant.org
 DOMAIN,speedtest-p1.interphone.com.au
 DOMAIN,speedtest-perth.launtel.net.au
+DOMAIN,speedtest-spo.fibranort.com.br
 DOMAIN,speedtest-tdc3.tasmanet.com.au
 DOMAIN,speedtest-tls.one-elephant.org
 DOMAIN,speedtest-vsbu.rolimnet.com.br
@@ -3086,6 +3094,7 @@ DOMAIN,speedtest.peariverbroadband.com
 DOMAIN,speedtest.pinguimtelecom.net.br
 DOMAIN,speedtest.saidnettelecom.com.br
 DOMAIN,speedtest.southernfiberworx.com
+DOMAIN,speedtest.speednetmacapa.com.br
 DOMAIN,speedtest.vienna.nodescrape.net
 DOMAIN,speedtest.xxs-speedtest-zxxy.me
 DOMAIN,speedtest01.adl1.spintel.net.au
@@ -3261,6 +3270,7 @@ DOMAIN,lcrs-speedtest-02.brightspeed.com
 DOMAIN,lnk-speedtest.networknebraska.net
 DOMAIN,mum-speedtest.digianaspeednet.com
 DOMAIN,mumbaispeedtest.pioneeronline.com
+DOMAIN,ookla-london3.tropicalhosting.net
 DOMAIN,ookla-speedtest.starverse.network
 DOMAIN,ooklaspeedtest-ist1.quickzone.net
 DOMAIN,poitiers3.d2m.c2d.liveservices.fr
@@ -3486,9 +3496,11 @@ DOMAIN,speedtest.mirror.serversaustralia.com.au
 DOMAIN,st-zonguldakeregli-1.turksatkablo.com.tr
 DOMAIN,tampfl-speedtest-ookla-01.st.charter.com
 DOMAIN,ukms-speedtest-newyork.tropicalgames.net
+DOMAIN,speedtest-albuquerque.resoundnetworks.com
 DOMAIN,speedtest-mel.vic.au.hostuniversal.com.au
 DOMAIN,speedtest-syd.nsw.au.hostuniversal.com.au
 DOMAIN,chich0003ooklaspeedtestserver01.wiline.com
+DOMAIN,ookla.speedtest.freethought-internet.co.uk
 DOMAIN,speedtest-baltimore.greenlightnetworks.com
 DOMAIN,speedtest-bethlehem.greenlightnetworks.com
 DOMAIN,speedtest-rochester.greenlightnetworks.com
