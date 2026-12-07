@@ -21,7 +21,7 @@
 
 > 本区域由 GitHub Actions 自动刷新，唯一内容来源是 `dist/Final-Recommended.conf`，包含 `[General]` 和 `[Rule]`。请不要手动编辑本区域。
 
-> 最后构建：`2026-11-30T08:55:00Z` · 来源 Commit：[`b4fe783`](https://github.com/ByteVista/Surge-Rule-Hub/commit/b4fe783905e7cea951fc457dbab456bb1e00f0d6) · [Actions Run #46385747011](https://github.com/ByteVista/Surge-Rule-Hub/actions/runs/46385747011)
+> 最后构建：`2026-12-07T08:50:43Z` · 来源 Commit：[`3a6e6a9`](https://github.com/ByteVista/Surge-Rule-Hub/commit/3a6e6a9db29b0eb456d745ab2fbe0de57c082902) · [Actions Run #47784086179](https://github.com/ByteVista/Surge-Rule-Hub/actions/runs/47784086179)
 
 GitHub 代码块右上角可直接复制；也可打开 [`dist/Final-Recommended.conf`](dist/Final-Recommended.conf) 查看文件。
 

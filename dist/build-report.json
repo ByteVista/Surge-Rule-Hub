@@ -4,26 +4,26 @@
     "awa_ads": {
       "status": "ok",
       "format": "surge",
-      "parsed_rules": 998,
+      "parsed_rules": 997,
       "bytes": 28307
     },
     "sukka_reject_no_drop": {
       "status": "ok",
       "format": "surge",
-      "parsed_rules": 46,
-      "bytes": 1908
+      "parsed_rules": 52,
+      "bytes": 2102
     },
     "sukka_reject_drop": {
       "status": "ok",
       "format": "surge",
-      "parsed_rules": 32,
-      "bytes": 1443
+      "parsed_rules": 31,
+      "bytes": 1415
     },
     "sukka_speedtest_domainset": {
       "status": "ok",
       "format": "domainset",
-      "parsed_rules": 3518,
-      "bytes": 90556
+      "parsed_rules": 3532,
+      "bytes": 90906
     },
     "v2_discord": {
       "status": "ok",
@@ -34,8 +34,8 @@
     "sukka_cdn_domainset": {
       "status": "ok",
       "format": "domainset",
-      "parsed_rules": 4697,
-      "bytes": 90139
+      "parsed_rules": 4704,
+      "bytes": 90269
     },
     "sukka_cdn_non_ip": {
       "status": "ok",
@@ -106,8 +106,8 @@
     "sukka_download_domainset": {
       "status": "ok",
       "format": "domainset",
-      "parsed_rules": 1969,
-      "bytes": 45683
+      "parsed_rules": 1971,
+      "bytes": 45718
     },
     "sukka_download_non_ip": {
       "status": "ok",
@@ -118,14 +118,14 @@
     "sukka_global": {
       "status": "ok",
       "format": "surge",
-      "parsed_rules": 1277,
-      "bytes": 33422
+      "parsed_rules": 1279,
+      "bytes": 33484
     },
     "sukka_domestic": {
       "status": "ok",
       "format": "surge",
-      "parsed_rules": 876,
-      "bytes": 22814
+      "parsed_rules": 879,
+      "bytes": 22904
     },
     "sukka_direct": {
       "status": "ok",
@@ -142,14 +142,14 @@
     "sukka_china_ip": {
       "status": "ok",
       "format": "surge",
-      "parsed_rules": 3889,
-      "bytes": 92061
+      "parsed_rules": 3881,
+      "bytes": 91867
     },
     "sukka_china_ip6": {
       "status": "ok",
       "format": "surge",
-      "parsed_rules": 3445,
-      "bytes": 88936
+      "parsed_rules": 1288,
+      "bytes": 34973
     },
     "elysian_apple_update": {
       "status": "ok",
@@ -190,8 +190,8 @@
     "rulego_ai": {
       "status": "ok",
       "format": "surge",
-      "parsed_rules": 77,
-      "bytes": 2648
+      "parsed_rules": 79,
+      "bytes": 2723
     },
     "rulego_wechat": {
       "status": "ok",
@@ -227,7 +227,7 @@
       "status": "ok",
       "format": "v2fly",
       "parsed_rules": 946,
-      "bytes": 12516
+      "bytes": 12452
     },
     "v2_twitter": {
       "status": "ok",
@@ -292,8 +292,8 @@
     "v2_bybit": {
       "status": "ok",
       "format": "v2fly",
-      "parsed_rules": 16,
-      "bytes": 214
+      "parsed_rules": 22,
+      "bytes": 362
     },
     "v2_okx": {
       "status": "ok",
@@ -358,8 +358,8 @@
     "quixotic_crypto": {
       "status": "ok",
       "format": "surge",
-      "parsed_rules": 421,
-      "bytes": 11431
+      "parsed_rules": 427,
+      "bytes": 11629
     },
     "lm_hoyoverse": {
       "status": "ok",
@@ -588,27 +588,27 @@
   "services": {
     "ads": {
       "active": "awa",
-      "non_ip": 985,
+      "non_ip": 984,
       "ip": 13,
-      "total": 998
+      "total": 997
     },
     "reject-no-drop": {
       "active": "sukka",
-      "non_ip": 46,
+      "non_ip": 52,
       "ip": 0,
-      "total": 46
+      "total": 52
     },
     "reject-drop": {
       "active": "sukka",
-      "non_ip": 32,
+      "non_ip": 31,
       "ip": 0,
-      "total": 32
+      "total": 31
     },
     "speedtest": {
       "active": "sukka",
-      "non_ip": 3517,
+      "non_ip": 3531,
       "ip": 0,
-      "total": 3517
+      "total": 3531
     },
     "discord": {
       "active": "v2fly",
@@ -618,9 +618,9 @@
     },
     "cdn": {
       "active": "sukka",
-      "non_ip": 4782,
+      "non_ip": 4789,
       "ip": 0,
-      "total": 4782
+      "total": 4789
     },
     "apple-private-relay": {
       "active": "sukka",
@@ -732,9 +732,9 @@
     },
     "bybit-eu": {
       "active": "v2fly+sukka",
-      "non_ip": 16,
+      "non_ip": 22,
       "ip": 0,
-      "total": 16
+      "total": 22
     },
     "binance-us": {
       "active": "v2fly+sukka",
@@ -810,9 +810,9 @@
     },
     "telegram": {
       "active": "sukka",
-      "non_ip": 15,
+      "non_ip": 16,
       "ip": 19,
-      "total": 34
+      "total": 35
     },
     "x": {
       "active": "v2fly",
@@ -846,21 +846,21 @@
     },
     "download": {
       "active": "sukka",
-      "non_ip": 1979,
+      "non_ip": 1981,
       "ip": 0,
-      "total": 1979
+      "total": 1981
     },
     "global-proxy": {
       "active": "sukka",
-      "non_ip": 1277,
+      "non_ip": 1279,
       "ip": 0,
-      "total": 1277
+      "total": 1279
     },
     "domestic": {
       "active": "sukka",
-      "non_ip": 876,
+      "non_ip": 879,
       "ip": 2,
-      "total": 878
+      "total": 881
     },
     "direct": {
       "active": "sukka",
@@ -871,8 +871,8 @@
     "china-ip": {
       "active": "sukka",
       "non_ip": 1,
-      "ip": 7332,
-      "total": 7333
+      "ip": 5167,
+      "total": 5168
     },
     "wechat": {
       "active": "rulego",
