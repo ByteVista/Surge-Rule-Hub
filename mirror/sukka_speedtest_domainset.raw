@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-05T23:13:50.396Z
-# Size: 3532
+# Last Updated: 2026-12-13T06:50:18.316Z
+# Size: 3568
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:e31xVy0au2uf2Oi5WmjkzwFHusjAr7gFicjanV5mq8U$
+# $content-hash-v1$:EarL5cVZiQwCf4bblgX-92BtXIU-kvXrGI7G2KtfzhM$
 #########################################
 7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 .fast.com
@@ -189,6 +189,7 @@ spt1.seed.net.tw
 spx.r2mpe.com.br
 st-fmt.midco.net
 st-lwr.midco.net
+st1.cfhcable.net
 st1.osawi.com.tr
 st1.scaleway.com
 st20.netspeed.tr
@@ -201,6 +202,7 @@ iad-rtr1.guwin.us
 iperf.gakijken.nl
 kami.smartone.com
 lon-rtr1.guwin.us
+mci-rtr1.guwin.us
 mirror.nforce.com
 mns.i-systems.com
 nico2004canada.de
@@ -248,6 +250,7 @@ speedbng.n-tel.in
 speedkle.htspl.in
 speedmum.n-tel.in
 speedtest.23m.com
+speedtest.4all.it
 speedtest.4isp.it
 speedtest.asvt.ru
 speedtest.bgsi.io
@@ -305,6 +308,7 @@ www.librespeed.fi
 ch1.chtm.hinet.net
 ds19.vipconnect.mx
 eregli.flix.net.tr
+fetcy1.seed.net.tw
 fetdl2.seed.net.tw
 fetkt1.seed.net.tw
 fetml1.seed.net.tw
@@ -474,6 +478,7 @@ sp1.sellnett.com.br
 sp1.snsinternet.com
 sp1.suprinet.net.br
 sp2.clouddesktop.in
+speed.ambalanet.com
 speed.datahouse.net
 speed.fs-it.systems
 speed.malang.net.in
@@ -899,6 +904,7 @@ ncc-speed.kbro.com.tw
 nico2004-speedtest.de
 ntp-speed.kbro.com.tw
 nty-speed.kbro.com.tw
+ookla-lhr.as36231.net
 ookla.cozycritters.eu
 ookla.kernwifi.com.au
 ookla.mthnetworks.com
@@ -1895,6 +1901,7 @@ ookla-ks.mercuryfiber.com
 .ookla-speedtests.e2ro.com
 ookla.la.ca.sharktech.net
 ookla.oriontelecom.com.br
+ookla.services.proxad.net
 ookla1.1und1-mobilfunk.de
 ookla2.1und1-mobilfunk.de
 ookla3.1und1-mobilfunk.de
@@ -2402,6 +2409,7 @@ speedtest.buzzbroadband.com
 speedtest.cenosnetworks.net
 speedtest.chi.sharktech.net
 speedtest.chi1.nitelusa.net
+speedtest.chicago.xiber.net
 speedtest.coliseunet.com.br
 speedtest.connectbv8.com.br
 speedtest.connectjasper.com
@@ -2423,6 +2431,7 @@ speedtest.lax01.xfernet.net
 speedtest.lax1.nitelusa.net
 speedtest.linkselect.com.br
 speedtest.logonbroadband.in
+speedtest.lsan.ca.ogital.ai
 speedtest.miam.fl.wtsky.net
 speedtest.milaninternet.com
 speedtest.mobtelecom.com.br
@@ -2476,6 +2485,32 @@ speedtesthost.sasknet.sk.ca
 speedtestla.gethotwired.com
 speedtestlon.telefonica.com
 srv12.mtlcx03.fibrenoire.ca
+st02.speedtest.techminds.ca
+st03.speedtest.techminds.ca
+st05.speedtest.techminds.ca
+st06.speedtest.techminds.ca
+st07.speedtest.techminds.ca
+st08.speedtest.techminds.ca
+st09.speedtest.techminds.ca
+st11.speedtest.techminds.ca
+st12.speedtest.techminds.ca
+st13.speedtest.techminds.ca
+st14.speedtest.techminds.ca
+st15.speedtest.techminds.ca
+st17.speedtest.techminds.ca
+st18.speedtest.techminds.ca
+st22.speedtest.techminds.ca
+st24.speedtest.techminds.ca
+st26.speedtest.techminds.ca
+st27.speedtest.techminds.ca
+st28.speedtest.techminds.ca
+st31.speedtest.techminds.ca
+st32.speedtest.techminds.ca
+st33.speedtest.techminds.ca
+st35.speedtest.techminds.ca
+st36.speedtest.techminds.ca
+st37.speedtest.techminds.ca
+st38.speedtest.techminds.ca
 stbarriewireless.rogers.com
 stbowmanville.netcrawler.ca
 stguelphwireless.rogers.com
@@ -2944,6 +2979,7 @@ speedtest.accessoninternet.com
 speedtest.ade01.launtel.net.au
 speedtest.amazonasfiber.com.br
 speedtest.amazontelecom.com.br
+speedtest.ash.rolltide.network
 speedtest.atl1.jmfnetworks.net
 speedtest.belmontcountygig.com
 speedtest.bigventuresmedia.com
