@@ -21,7 +21,7 @@
 
 > 本区域由 GitHub Actions 自动刷新，唯一内容来源是 `dist/Final-Recommended.conf`，包含 `[General]` 和 `[Rule]`。请不要手动编辑本区域。
 
-> 最后构建：`2026-12-14T14:49:26Z` · 来源 Commit：[`8a38813`](https://github.com/ByteVista/Surge-Rule-Hub/commit/8a38813f4c62cf1fd613348840e362dd560f5faf) · [Actions Run #49313576394](https://github.com/ByteVista/Surge-Rule-Hub/actions/runs/49313576394)
+> 最后构建：`2026-12-21T06:09:30Z` · 来源 Commit：[`8e78f37`](https://github.com/ByteVista/Surge-Rule-Hub/commit/8e78f37b8a82a37adef13d3a4f36911c087e66c8) · [Actions Run #50740629740](https://github.com/ByteVista/Surge-Rule-Hub/actions/runs/50740629740)
 
 GitHub 代码块右上角可直接复制；也可打开 [`dist/Final-Recommended.conf`](dist/Final-Recommended.conf) 查看文件。
 
@@ -148,8 +148,6 @@ RULE-SET,https://raw.githubusercontent.com/ByteVista/Surge-Rule-Hub/main/rules/g
 RULE-SET,https://raw.githubusercontent.com/ByteVista/Surge-Rule-Hub/main/rules/domestic.non_ip.list,DIRECT,extended-matching
 # > Direct [sukka]
 RULE-SET,https://raw.githubusercontent.com/ByteVista/Surge-Rule-Hub/main/rules/direct.non_ip.list,DIRECT,extended-matching
-# > China IP [sukka]
-RULE-SET,https://raw.githubusercontent.com/ByteVista/Surge-Rule-Hub/main/rules/china-ip.non_ip.list,DIRECT,extended-matching
 # > WeChat [rulego]
 RULE-SET,https://raw.githubusercontent.com/ByteVista/Surge-Rule-Hub/main/rules/wechat.non_ip.list,DIRECT,extended-matching
 

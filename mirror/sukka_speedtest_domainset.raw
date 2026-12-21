@@ -1,16 +1,15 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-13T06:50:18.316Z
-# Size: 3568
+# Last Updated: 2026-12-19T20:14:29.726Z
+# Size: 3577
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:EarL5cVZiQwCf4bblgX-92BtXIU-kvXrGI7G2KtfzhM$
+# $content-hash-v1$:OTcA21qMpl9Tmm4DossYi-TrCj4WIy_52Es9frTFAYY$
 #########################################
-7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 .fast.com
 fastme.ir
 .nperf.net
@@ -380,6 +379,7 @@ speedtest.eyg01.nl
 speedtest.fhsu.edu
 speedtest.fiuc.net
 speedtest.hbci.com
+speedtest.ilpt.com
 speedtest.inoc.net
 speedtest.itel.com
 speedtest.k-fo.net
@@ -650,6 +650,7 @@ ookla.nw8.as6453.net
 ookla.opticaltel.com
 ookla.pvu.as6453.net
 ookla.pye.as6453.net
+ookla.scaleblade.com
 ookla.slimnet.com.br
 ookla.snt.utwente.nl
 ookla.svw.as6453.net
@@ -759,6 +760,7 @@ speedtest.netafy.com
 speedtest.nethiz.net
 speedtest.netpool.in
 speedtest.netrack.ru
+speedtest.novatio.es
 speedtest.oopaya.com
 speedtest.opiquad.it
 speedtest.quadro.net
@@ -783,6 +785,7 @@ speedtest.vee.com.tw
 speedtest.vpsfree.es
 .speedtest.warian.net
 speedtest.westpa.net
+speedtest.wifiman.at
 speedtest.wsp.net.br
 speedtest.xipnet.com
 speedtest.yalniz.net
@@ -1223,6 +1226,7 @@ speedtest.cytranet.net
 speedtest.datos101.com
 speedtest.differnet.es
 speedtest.drie-host.nl
+speedtest.dropmail.icu
 speedtest.durgawifi.in
 speedtest.e-net.net.in
 speedtest.einet.etc.br
@@ -1270,6 +1274,7 @@ speedtest.micron21.com
 .speedtest.mire.sfr.net
 speedtest.mismenet.net
 speedtest.mixam.com.br
+speedtest.moklav.co.jp
 speedtest.net360.cloud
 speedtest.netflash.net
 speedtest.netzwerge.de
@@ -1782,6 +1787,7 @@ speedtest.meerfarbig.net
 speedtest.mia.upx.net.br
 speedtest.mtl.cooptel.ca
 speedtest.mum.excitel.in
+speedtest.nerdpol.online
 speedtest.netcalibre.net
 speedtest.netwifi.com.tr
 speedtest.nuclearhost.it
@@ -2003,6 +2009,7 @@ speedtest.rajeshcable.com
 speedtest.respawnhost.com
 speedtest.rtm.t-mobile.nl
 speedtest.samparkinfo.com
+speedtest.securing365.com
 speedtest.sesfiber.com.br
 speedtest.sg.aixxycode.id
 speedtest.sinetonline.net
@@ -2368,6 +2375,7 @@ sp1.boomerangtelecom.com.br
 spdtest.omegatelecom.net.br
 speed.kansas.smishcraft.com
 speed.lax-1.serverforge.org
+speednetbc.brsserver.com.br
 speedtest-asiago.wifiweb.it
 speedtest-bne0.encoo.com.au
 speedtest-ist1.netlojik.com
@@ -2601,6 +2609,7 @@ speedtest-nl.hyperfilter.com
 speedtest-sossano.wifiweb.it
 speedtest-syd.thecore.net.au
 speedtest-tr.atakanozban.com
+speedtest-tucson.ideatek.com
 speedtest-wichita.kanren.net
 speedtest-zion.fireflyva.com
 speedtest.airnetnetworks.com
